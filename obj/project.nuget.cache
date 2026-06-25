@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "C0Wlm/TjtzE=",
+  "success": true,
+  "projectFilePath": "D:\\Personal Learning\\dotnet\\ApiLearningLab\\ManualStepApi\\ManualStepApi.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\achakma\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.17\\microsoft.aspnetcore.openapi.9.0.17.nupkg.sha512",
+    "C:\\Users\\achakma\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
