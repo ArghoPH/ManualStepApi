@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ManualStepApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+789bcc5ddec002ce8ce34a2bcff29aa59a80be5f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f1e8a52b8776426ae536258b9558ea457ecbabc1")]
 [assembly: System.Reflection.AssemblyProductAttribute("ManualStepApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ManualStepApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -2,14 +2,7 @@ var builder = WebApplication.CreateBuilder(args);
 
 var app = builder.Build();
 
-app.MapGet("/", () =>
-{
-    return "Manual Setup Api is Runing";
-});
-
-app.MapGet("/api/manual-step", () =>
-{
-    return new[]
+var manualSteps = new[]
     {
      new
     {
@@ -30,10 +23,30 @@ app.MapGet("/api/manual-step", () =>
         userRolde = "Billing User Entry",
         goal = "Create a Billing User Entry",
     }
+    };
 
+app.MapGet("/", () =>
+{
+    return "Manual Setup Api is Runing";
+});
 
-};
+app.MapGet("/api/ping", () =>
+{
+    return new
+    {
+        message = "Api is Runing"
+    };
+}
 
+);
+
+app.MapGet("/api/manual-step", () =>
+{
+
+    {
+        return manualSteps;
+    }
+    ;
 });
 
 app.Run();
